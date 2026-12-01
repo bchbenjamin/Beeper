@@ -1,9 +1,16 @@
-# Ferrum (working title)
+# Beeper — unofficial native desktop client
 
-An unofficial native desktop client research project for existing Beeper accounts. No hosted infrastructure, Electron, or WebView-based primary UI. Windows uses WinUI 3; Fedora KDE uses Qt 6/Kirigami. A shared Rust core is planned. Preserve Beeper features before replacing the official client.
+Community-led research and development of a lightweight native desktop client for existing Beeper accounts. Our goal is to make unified messaging practical on memory-constrained computers, with native Windows 11 and Fedora KDE interfaces and no additional hosted infrastructure.
 
-See [architecture](docs/architecture.md), [upstreams](docs/upstreams.md), and [feature audit](docs/feature-audit.md). This is a research scaffold, not a functioning messenger.
+**Not affiliated with, endorsed by, or maintained by Beeper or Automattic.** Beeper is the name of the service this project aims to support; the official application remains available at https://www.beeper.com/.
 
-Generate an API inventory: `python3 tools/api_inventory.py path/to/openapi.json > docs/api-inventory.tsv`.
+## Status
+Early research scaffold, not a usable messaging client. Do not replace the official app yet. Windows headless runtime support is a known blocker; feature parity, memory savings and platform builds are not yet verified.
 
-Read [initial findings](docs/initial-findings.md) for the verified Windows runtime blocker and package inspection status.
+## Architecture
+WinUI 3 / C# on Windows, Qt 6 / Kirigami on Fedora, and shared Rust logic where useful. Reuse licensed components selectively from Unigram, NeoChat and official Beeper SDKs; preserve existing accounts and avoid separate cloud deployments. See [architecture](docs/architecture.md), [upstreams](docs/upstreams.md), [feature audit](docs/feature-audit.md) and [initial findings](docs/initial-findings.md).
+
+## Contributing
+Contributions, testing and upstream compatibility research are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Do not submit proprietary binaries, extracted code, private messages, credentials or unlicensed assets. Source reuse must include provenance and license review. License terms for the combined implementation are pending review before accepting copied components.
+
+Generate the documented API inventory with `python3 tools/api_inventory.py path/to/openapi.json > docs/api-inventory.tsv`.
