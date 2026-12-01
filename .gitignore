@@ -1,0 +1,7 @@
+target/
+__pycache__/
+*.exe
+*.AppImage
+.env
+.env.*
+research/private/

@@ -1,0 +1,24 @@
+method	path	operation_id	tags	summary	verification
+GET	/v1/accounts	getAccounts	Accounts	List connected accounts	UNVERIFIED
+GET	/v1/accounts/{accountID}/contacts	searchContacts	Contacts	Search contacts	UNVERIFIED
+GET	/v1/accounts/{accountID}/contacts/list	listContacts	Contacts	List contacts	UNVERIFIED
+POST	/v1/assets/download	downloadAsset	App	Download an asset	UNVERIFIED
+GET	/v1/assets/serve	serveAsset	App	Serve an asset	UNVERIFIED
+POST	/v1/assets/upload	uploadAsset	App	Upload an asset	UNVERIFIED
+POST	/v1/assets/upload/base64	uploadAssetBase64	App	Upload an asset (base64)	UNVERIFIED
+GET	/v1/chats	listChats	Chats	List chats	UNVERIFIED
+POST	/v1/chats	createChat	Chats	Create or start a chat	UNVERIFIED
+GET	/v1/chats/search	searchChats	Chats	Search chats	UNVERIFIED
+GET	/v1/chats/{chatID}	getChat	Chats	Retrieve chat details	UNVERIFIED
+POST	/v1/chats/{chatID}/archive	archiveChat	Chats	Archive or unarchive a chat	UNVERIFIED
+GET	/v1/chats/{chatID}/messages	listMessages	Messages	List messages	UNVERIFIED
+POST	/v1/chats/{chatID}/messages	sendMessage	Messages	Send a message	UNVERIFIED
+PUT	/v1/chats/{chatID}/messages/{messageID}	editMessage	Messages	Edit a message	UNVERIFIED
+DELETE	/v1/chats/{chatID}/messages/{messageID}/reactions	removeReaction	Messages	Remove a reaction	UNVERIFIED
+POST	/v1/chats/{chatID}/messages/{messageID}/reactions	addReaction	Messages	Add a reaction	UNVERIFIED
+DELETE	/v1/chats/{chatID}/reminders	clearChatReminder	Chats	Delete a chat reminder	UNVERIFIED
+POST	/v1/chats/{chatID}/reminders	setChatReminder	Chats	Create a chat reminder	UNVERIFIED
+POST	/v1/focus	focusApp	App	Focus Beeper Desktop app	UNVERIFIED
+GET	/v1/info	get_connect_info	App	Get Connect server info	UNVERIFIED
+GET	/v1/messages/search	searchMessages	Messages	Search messages	UNVERIFIED
+GET	/v1/search	search	App	Search	UNVERIFIED
