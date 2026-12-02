@@ -1,5 +1,6 @@
 //! Shared core scaffold. No backend is assumed functional until verified.
 pub mod api;
+pub mod transport;
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum BackendKind {
     OfficialLocalRuntime,
