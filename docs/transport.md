@@ -1,0 +1,3 @@
+# Local HTTP implementation
+
+Initial blocking Rust HTTP adapter for a dedicated background worker. Supports relative documented request targets, bearer auth, explicit loopback socket, no proxy/redirect/retry, bounded body sizes and timeouts. Account/chat/message retrieval and text/reply sending have convenience methods. JSON payload and response typing, asset streaming/multipart, cancellation, sync, OAuth and runtime discovery are follow-up implementation. The adapter does not launch Electron or any local runtime, and does not establish Windows headless compatibility. No live calls have been made. Full visual, live-account, security and performance validation is deferred until the application implementation is assembled.
