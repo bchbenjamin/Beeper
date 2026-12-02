@@ -1,0 +1,7 @@
+# Native frontend worker protocol (v1)
+
+Launch the bundled beeper-native-worker as a child with private stdin/stdout pipes. Send one JSON object per line and read exactly one response. Do not log pipes, arguments or payloads. The worker opens no listening port and persists no account data. Obtain a user-approved local API token by official authorization; secure OS credential-store integration is pending. No copying Beeper session files. Connect explicitly selects a known loopback socket and requests the documented runtime info; TCP discovery alone does not authenticate the process.
+
+The shared session actions cover discovery, connection, accounts, chat/message refresh and pagination, cached snapshots, search, contacts, send/edit/reaction, reminders, archive, create/start conversations and bounded media uploads. Cache size is bounded by entry count and approximate serialized bytes, not measured process RAM. Up to eight message windows; writes invalidate affected windows. Manual refresh is implemented, not live WebSocket synchronization. Event handling, runtime lifecycle, OAuth PKCE, secure storage, native UIs and large media remain pending. Windows official headless installer remains unsupported. No live feature compatibility is claimed.
+
+Source: OpenAPI revision 1690cc46; official CLI watch documentation (chat.upserted, chat.deleted, message.upserted, message.deleted; endpoint from /v1/info). Verify event envelopes and reconnect semantics before claiming live sync.

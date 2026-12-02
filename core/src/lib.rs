@@ -1,4 +1,7 @@
 //! Shared core scaffold. No backend is assumed functional until verified.
+pub mod runtime;
+pub mod cache;
+pub mod session;
 pub mod api;
 pub mod transport;
 pub mod models;
